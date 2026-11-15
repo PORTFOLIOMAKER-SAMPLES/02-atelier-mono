@@ -12,126 +12,256 @@
   <link rel="icon" href="data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%2064%2064%22%3E%3Crect%20width%3D%2264%22%20height%3D%2264%22%20rx%3D%2214%22%20fill%3D%22%234f6bff%22%2F%3E%3Ctext%20x%3D%2232%22%20y%3D%2234%22%20text-anchor%3D%22middle%22%20dominant-baseline%3D%22central%22%20font-family%3D%22system-ui%2Csans-serif%22%20font-size%3D%2240%22%20font-weight%3D%22700%22%20fill%3D%22%23fff%22%3E%EB%8F%84%3C%2Ftext%3E%3C%2Fsvg%3E" />
   <link rel="stylesheet" href="./assets/site.css" />
   <style>@view-transition { navigation: auto; }</style>
+  <style>html{scroll-behavior:smooth}.wf-pg{display:block}html,body{background:#0b0b12}.wf-headbar{position:sticky;top:0;z-index:60;min-height:0!important;padding-top:0!important;padding-bottom:0!important}.wf-headbar--still{position:static}.wf-footbar{min-height:0!important;padding-top:0!important}.wf-headbar .wf__region{position:static!important;align-self:stretch!important;width:100%}.wf-headbar--side{position:fixed;top:10px;bottom:10px;left:32px;width:240px;padding:0!important;overflow:auto}.wf-headbar--side .wf__region{height:100%}@media (max-width:760px){.wf-headbar--side{position:static;top:auto;bottom:auto;left:auto;width:auto;overflow:visible;margin:10px 32px 0}.wf-headbar--side .wf__region{height:auto}}.wf-pg{scroll-margin-top:70px}</style>
 </head>
 <body>
-  <div class="wf-page is-rowmax wf-enter wf-enter--up wf-ix" style="font-family:'Inter', -apple-system, 'Segoe UI', 'Malgun Gothic', 'Apple SD Gothic Neo', 'Noto Sans KR', system-ui, sans-serif;background:#0b0b12;--wf-bg:#0b0b12;--wf-text:#e9e9f2;color:#e9e9f2;--wf-surface:#16161f;--wf-line:#262633;--wf-muted:#b9bad4;--wf-accent:#6b6bff;--wf-on-accent:#ffffff;--wf-max:1200px;padding:10px 32px;--fx-dot-color:#7c8cff;--fx-star-color:#ffffff;--fx-char-color:#e9e9f2;--enter-at:2%;gap:24px">
-    <div class="wf" style="grid-template-columns:230px minmax(0, 1fr);grid-template-rows:auto 1fr auto;gap:24px">
-    <aside class="wf__region is-sticky" data-enter="left" style="grid-column:1;grid-row:1 / 4;min-height:0px;border-radius:0px;border-width:0px;padding:min(28px, 6vw)">
-      <div class="wf-aside" style="align-items:flex-start">
-        
-        <h2 class="wf-aside__name">박도현</h2>
-        <p class="wf-aside__role">프론트엔드 개발자</p>
-        <p class="wf-aside__bio">React와 TypeScript로 커머스와 예약 화면을 만듭니다.</p>
-        <nav class="wf-nav wf-nav--v" style="gap:10px">
-        <a href="index.html" class="wf-nav__item is-current">홈</a>
-        <a href="작업.html" class="wf-nav__item">작업</a>
-        <a href="이력.html" class="wf-nav__item">이력</a>
-        <a href="연락처.html" class="wf-nav__item">연락처</a>
+  <div class="wf-page wf-headbar" style="font-family:'Inter', -apple-system, 'Segoe UI', 'Malgun Gothic', 'Apple SD Gothic Neo', 'Noto Sans KR', system-ui, sans-serif;background:#0b0b12;--wf-bg:#0b0b12;--wf-text:#e9e9f2;color:#e9e9f2;--wf-surface:#16161f;--wf-line:#262633;--wf-muted:#b9bad4;--wf-accent:#6b6bff;--wf-on-accent:#ffffff;--wf-max:1200px;padding:10px 32px;--fx-dot-color:#7c8cff;--fx-star-color:#ffffff;--fx-char-color:#e9e9f2;--enter-at:2%;--wfm-bg:#f7f6f2;--wfm-text:#1d1d24;--wfm-surface:#ffffff;--wfm-line:#e3e1d9;--wfm-muted:#5d5d68;gap:24px"><div class="wf__region is-sticky has-divider" data-enter="up" style="grid-column:1;grid-row:1;min-height:0px;border-radius:0px;border-width:0px;padding:min(14px, 6vw)">
+      <div class="wf-bar" style="justify-content:space-between">
+        <span class="wf-bar__logo">~/dohyun.dev</span>
+        <nav class="wf-nav">
+        <a href="#pg-0" class="wf-nav__item is-current">홈</a>
+        <a href="#pg-1" class="wf-nav__item">작업</a>
+        <a href="#pg-2" class="wf-nav__item">이력</a>
+        <a href="#pg-3" class="wf-nav__item">연락처</a>
       </nav>
+        
+        <button type="button" class="wf-mode" data-mode-toggle aria-label="다크 / 라이트 전환"><svg class="wf-mode__moon" aria-hidden="true" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"/></svg><svg class="wf-mode__sun" aria-hidden="true" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M4.93 19.07l1.41-1.41M17.66 6.34l1.41-1.41"/></svg></button>
       </div>
-    </aside>
-    <section class="wf__region wf-tfx wf-tfx--chars wf-tfx-on--title" data-enter="right" style="grid-column:2;grid-row:1;min-height:0px;border-radius:0px;border-width:0px;padding:min(48px, 6vw);--tfx-step:40ms;--tfx-delay:0ms">
+    </div></div>
+  <section class="wf-pg" id="pg-0">
+  <div class="wf-page is-rowmax wf-enter wf-enter--up wf-ix" style="font-family:'Inter', -apple-system, 'Segoe UI', 'Malgun Gothic', 'Apple SD Gothic Neo', 'Noto Sans KR', system-ui, sans-serif;background:#0b0b12;--wf-bg:#0b0b12;--wf-text:#e9e9f2;color:#e9e9f2;--wf-surface:#16161f;--wf-line:#262633;--wf-muted:#b9bad4;--wf-accent:#6b6bff;--wf-on-accent:#ffffff;--wf-max:1200px;padding:10px 32px;--fx-dot-color:#7c8cff;--fx-star-color:#ffffff;--fx-char-color:#e9e9f2;--enter-at:2%;--wfm-bg:#f7f6f2;--wfm-text:#1d1d24;--wfm-surface:#ffffff;--wfm-line:#e3e1d9;--wfm-muted:#5d5d68;gap:24px">
+    <div class="wf" style="grid-template-columns:minmax(0, 1fr);grid-template-rows:auto;gap:24px">
+    
+    </div>
+    <div class="wf wf--row" style="grid-template-columns:repeat(24, minmax(0, 1fr));gap:24px">
+      <section class="wf__region wf-tfx wf-tfx--chars wf-tfx-on--title" data-enter="left" style="grid-column:1 / span 16;min-height:0px;border-radius:0px;border-width:0px;padding:min(48px, 6vw);--tfx-step:40ms;--tfx-delay:0ms" data-fx="dots" data-fx-spacing="28" data-fx-radius="1.7" data-fx-opacity="0.5" data-fx-depth="34" data-fx-speed="1" data-fx-angle="38" data-fx-ripple="0.35" data-fx-pointer="true">
       <div class="wf-hero" style="align-items:flex-start;text-align:left">
         
         <h1 class="wf-hero__title" style="font-size:clamp(1.9em, 8.5vw, calc(1.7 * 3.2em))"><span class="wf-sr">프론트엔드 개발자<br />박도현입니다</span><span aria-hidden="true" style="--tfx-n:15"><span class="wf-tfx__w"><span class="wf-tfx__ch" style="--i:0">프</span><span class="wf-tfx__ch" style="--i:1">론</span><span class="wf-tfx__ch" style="--i:2">트</span><span class="wf-tfx__ch" style="--i:3">엔</span><span class="wf-tfx__ch" style="--i:4">드</span><span class="wf-tfx__ch" style="--i:5">&nbsp;</span></span><span class="wf-tfx__w"><span class="wf-tfx__ch" style="--i:6">개</span><span class="wf-tfx__ch" style="--i:7">발</span><span class="wf-tfx__ch" style="--i:8">자</span></span><br /><span class="wf-tfx__w"><span class="wf-tfx__ch" style="--i:9">박</span><span class="wf-tfx__ch" style="--i:10">도</span><span class="wf-tfx__ch" style="--i:11">현</span><span class="wf-tfx__ch" style="--i:12">입</span><span class="wf-tfx__ch" style="--i:13">니</span><span class="wf-tfx__ch" style="--i:14">다</span></span></span></h1>
         <p class="wf-hero__sub">커머스 상품 페이지의 첫 화면을 4.1초에서 1.8초로 줄였습니다. 빠르고, 키보드로도 쓸 수 있는 화면을 만듭니다.</p>
-        <a class="wf-btn" style="border-radius:8px" href="연락처.html#contact">프로젝트 보기</a>
+        <a class="wf-btn" style="border-radius:8px" href="#contact">프로젝트 보기</a>
       </div>
     </section>
-    <div class="wf__region" data-enter="up" style="grid-column:2;grid-row:2;min-height:0px;border-radius:0px;border-width:0px;padding:min(0px, 6vw)">
-      <div class="wf-3d fx-model" style="height:min(380px, 62vh)" data-fx-src="./assets/files/laptop.glb" data-fx-environment-image="./assets/files/02-atelier-mono.hdr" data-fx-alt="개발할 때 쓰는 노트북" data-fx-camera-controls="true" data-fx-auto-rotate="true" data-fx-disable-zoom="true" data-fx-disable-pan="true" data-fx-exposure="1" data-fx-shadow-intensity="0.75" data-fx-shadow-softness="1" data-fx-auto-rotate-delay="3000" data-fx-rotation-per-second="18deg" data-fx-autoplay="true" data-fx-interaction-prompt="auto" data-fx-ar="false" data-fx-skybox="false" data-fx-follow="true" data-fx-follow-decay="80" data-fx-follow-yaw="28" data-fx-follow-pitch="10"></div>
+      <div class="wf__region" data-enter="right" style="grid-column:17 / span 8;min-height:0px;border-radius:0px;border-width:0px;padding:min(0px, 6vw)">
+      <div class="wf-3d fx-model" style="height:min(380px, 62vh)" data-fx-src="./assets/files/laptop.glb" data-fx-environment-image="./assets/files/02-atelier-mono.hdr" data-fx-alt="개발할 때 쓰는 노트북" data-fx-camera-controls="true" data-fx-auto-rotate="true" data-fx-disable-zoom="true" data-fx-disable-pan="true" data-fx-exposure="1" data-fx-shadow-intensity="0.75" data-fx-shadow-softness="1" data-fx-auto-rotate-delay="3000" data-fx-rotation-per-second="18deg" data-fx-autoplay="true" data-fx-interaction-prompt="auto" data-fx-ar="false" data-fx-skybox="false" data-fx-follow="false" data-fx-follow-decay="80" data-fx-follow-yaw="28" data-fx-follow-pitch="10"></div>
     </div>
-    <div class="wf__region" id="contact" data-enter="up" style="grid-column:2;grid-row:3;min-height:0px;border-radius:0px;border-width:0px;padding:min(24px, 6vw)"><footer class="wf-bar wf-bar--foot" style="justify-content:space-between">
+    </div>
+    <div class="wf" style="grid-template-columns:minmax(0, 1fr);grid-template-rows:auto auto;gap:24px">
+    <section class="wf__region" data-enter="up" style="grid-column:1;grid-row:1;min-height:0px;border-radius:0px;border-width:0px;padding:min(36px, 6vw)">
+      <div class="wf-sec" style="align-items:flex-start">
+        
+        
+        <div class="wf-stats"><div class="wf-stat"><b class="wf-stat__num"><i class="wf-stat__count" style="--wf-n-to:1" aria-hidden="true"></i><span class="wf-stat__plain" aria-hidden="true">1</span><span class="wf-stat__suffix" aria-hidden="true">.8s</span><span class="wf-sr">1.8s</span></b><span class="wf-stat__label">상품 상세 첫 화면 (전 4.1s)</span></div><div class="wf-stat"><b class="wf-stat__num"><i class="wf-stat__count" style="--wf-n-to:42" aria-hidden="true"></i><span class="wf-stat__plain" aria-hidden="true">42</span><span class="wf-stat__suffix" aria-hidden="true">개</span><span class="wf-sr">42개</span></b><span class="wf-stat__label">만든 공용 컴포넌트</span></div><div class="wf-stat"><b class="wf-stat__num"><i class="wf-stat__count" style="--wf-n-to:34" aria-hidden="true"></i><span class="wf-stat__plain" aria-hidden="true">34</span><span class="wf-stat__suffix" aria-hidden="true">편</span><span class="wf-sr">34편</span></b><span class="wf-stat__label">기술 블로그 글</span></div><div class="wf-stat"><b class="wf-stat__num"><i class="wf-stat__count" style="--wf-n-to:5" aria-hidden="true"></i><span class="wf-stat__plain" aria-hidden="true">5</span><span class="wf-stat__suffix" aria-hidden="true">년</span><span class="wf-sr">5년</span></b><span class="wf-stat__label">웹 개발 경력</span></div></div>
+      </div>
+    </section>
+    
+    </div>
+  </div>
+  </section>
+  <section class="wf-pg" id="pg-1">
+  <div class="wf-page is-rowmax wf-enter wf-enter--up wf-ix" style="font-family:'Inter', -apple-system, 'Segoe UI', 'Malgun Gothic', 'Apple SD Gothic Neo', 'Noto Sans KR', system-ui, sans-serif;background:#0b0b12;--wf-bg:#0b0b12;--wf-text:#e9e9f2;color:#e9e9f2;--wf-surface:#16161f;--wf-line:#262633;--wf-muted:#b9bad4;--wf-accent:#6b6bff;--wf-on-accent:#ffffff;--wf-max:1200px;padding:10px 32px;--fx-dot-color:#7c8cff;--fx-star-color:#ffffff;--fx-char-color:#e9e9f2;--enter-at:2%;--wfm-bg:#f7f6f2;--wfm-text:#1d1d24;--wfm-surface:#ffffff;--wfm-line:#e3e1d9;--wfm-muted:#5d5d68;gap:24px">
+    <div class="wf" style="grid-template-columns:minmax(0, 1fr);grid-template-rows:auto auto auto;gap:24px">
+    <section class="wf__region" id="대표-프로젝트" data-enter="up" style="grid-column:1;grid-row:2;min-height:0px;border-radius:0px;border-width:0px;padding:min(36px, 6vw)">
+      <div class="wf-gal is-phone2">
+        <h2 class="wf-sec__title">대표 프로젝트</h2>
+        
+        
+        <div class="wf-gal__grid" style="grid-template-columns:repeat(1, minmax(0, 1fr))">
+          <article class="wf-card"><span class="wf-card__body">
+              
+              <b class="wf-card__title">커머스 상품 상세 페이지 개편</b>
+              <span class="wf-card__stack wf-card__stack--badges"><span class="wf-tag wf-tag--badge" style="--bdg-bg:#000000;--bdg-fg:#ffffff"><svg class="wf-tag__logo" viewBox="0 0 24 24" aria-hidden="true"><path d="M18.665 21.978C16.758 23.255 14.465 24 12 24 5.377 24 0 18.623 0 12S5.377 0 12 0s12 5.377 12 12c0 3.583-1.574 6.801-4.067 9.001L9.219 7.2H7.2v9.596h1.615V9.251l9.85 12.727Zm-3.332-8.533 1.6 2.061V7.2h-1.6v6.245Z" fill="currentColor"/></svg>Next.js</span><span class="wf-tag wf-tag--badge" style="--bdg-bg:#555555;--bdg-fg:#ffffff">이미지 최적화</span></span>
+              <span class="wf-card__desc">이미지 지연 로딩과 서버 렌더링으로 첫 화면 표시 시간을 4.1초에서 1.8초로 줄였습니다.</span>
+              
+              
+              
+            </span></article>
+          <article class="wf-card"><span class="wf-card__body">
+              
+              <b class="wf-card__title">병원 진료 예약 화면</b>
+              <span class="wf-card__stack wf-card__stack--badges"><span class="wf-tag wf-tag--badge" style="--bdg-bg:#61DAFB;--bdg-fg:#111111"><svg class="wf-tag__logo" viewBox="0 0 24 24" aria-hidden="true"><path d="M14.23 12.004a2.236 2.236 0 0 1-2.235 2.236 2.236 2.236 0 0 1-2.236-2.236 2.236 2.236 0 0 1 2.235-2.236 2.236 2.236 0 0 1 2.236 2.236zm2.648-10.69c-1.346 0-3.107.96-4.888 2.622-1.78-1.653-3.542-2.602-4.887-2.602-.41 0-.783.093-1.106.278-1.375.793-1.683 3.264-.973 6.365C1.98 8.917 0 10.42 0 12.004c0 1.59 1.99 3.097 5.043 4.03-.704 3.113-.39 5.588.988 6.38.32.187.69.275 1.102.275 1.345 0 3.107-.96 4.888-2.624 1.78 1.654 3.542 2.603 4.887 2.603.41 0 .783-.09 1.106-.275 1.374-.792 1.683-3.263.973-6.365C22.02 15.096 24 13.59 24 12.004c0-1.59-1.99-3.097-5.043-4.032.704-3.11.39-5.587-.988-6.38-.318-.184-.688-.277-1.092-.278zm-.005 1.09v.006c.225 0 .406.044.558.127.666.382.955 1.835.73 3.704-.054.46-.142.945-.25 1.44-.96-.236-2.006-.417-3.107-.534-.66-.905-1.345-1.727-2.035-2.447 1.592-1.48 3.087-2.292 4.105-2.295zm-9.77.02c1.012 0 2.514.808 4.11 2.28-.686.72-1.37 1.537-2.02 2.442-1.107.117-2.154.298-3.113.538-.112-.49-.195-.964-.254-1.42-.23-1.868.054-3.32.714-3.707.19-.09.4-.127.563-.132zm4.882 3.05c.455.468.91.992 1.36 1.564-.44-.02-.89-.034-1.345-.034-.46 0-.915.01-1.36.034.44-.572.895-1.096 1.345-1.565zM12 8.1c.74 0 1.477.034 2.202.093.406.582.802 1.203 1.183 1.86.372.64.71 1.29 1.018 1.946-.308.655-.646 1.31-1.013 1.95-.38.66-.773 1.288-1.18 1.87-.728.063-1.466.098-2.21.098-.74 0-1.477-.035-2.202-.093-.406-.582-.802-1.204-1.183-1.86-.372-.64-.71-1.29-1.018-1.946.303-.657.646-1.313 1.013-1.954.38-.66.773-1.286 1.18-1.868.728-.064 1.466-.098 2.21-.098zm-3.635.254c-.24.377-.48.763-.704 1.16-.225.39-.435.782-.635 1.174-.265-.656-.49-1.31-.676-1.947.64-.15 1.315-.283 2.015-.386zm7.26 0c.695.103 1.365.23 2.006.387-.18.632-.405 1.282-.66 1.933-.2-.39-.41-.783-.64-1.174-.225-.392-.465-.774-.705-1.146zm3.063.675c.484.15.944.317 1.375.498 1.732.74 2.852 1.708 2.852 2.476-.005.768-1.125 1.74-2.857 2.475-.42.18-.88.342-1.355.493-.28-.958-.646-1.956-1.1-2.98.45-1.017.81-2.01 1.085-2.964zm-13.395.004c.278.96.645 1.957 1.1 2.98-.45 1.017-.812 2.01-1.086 2.964-.484-.15-.944-.318-1.37-.5-1.732-.737-2.852-1.706-2.852-2.474 0-.768 1.12-1.742 2.852-2.476.42-.18.88-.342 1.356-.494zm11.678 4.28c.265.657.49 1.312.676 1.948-.64.157-1.316.29-2.016.39.24-.375.48-.762.705-1.158.225-.39.435-.788.636-1.18zm-9.945.02c.2.392.41.783.64 1.175.23.39.465.772.705 1.143-.695-.102-1.365-.23-2.006-.386.18-.63.406-1.282.66-1.933zM17.92 16.32c.112.493.2.968.254 1.423.23 1.868-.054 3.32-.714 3.708-.147.09-.338.128-.563.128-1.012 0-2.514-.807-4.11-2.28.686-.72 1.37-1.536 2.02-2.44 1.107-.118 2.154-.3 3.113-.54zm-11.83.01c.96.234 2.006.415 3.107.532.66.905 1.345 1.727 2.035 2.446-1.595 1.483-3.092 2.295-4.11 2.295-.22-.005-.406-.05-.553-.132-.666-.38-.955-1.834-.73-3.703.054-.46.142-.944.25-1.438zm4.56.64c.44.02.89.034 1.345.034.46 0 .915-.01 1.36-.034-.44.572-.895 1.095-1.345 1.565-.455-.47-.91-.993-1.36-1.565z" fill="currentColor"/></svg>React</span><span class="wf-tag wf-tag--badge" style="--bdg-bg:#555555;--bdg-fg:#ffffff">웹 접근성</span></span>
+              <span class="wf-card__desc">달력과 시간 선택을 키보드와 화면 낭독기로도 쓸 수 있게 다시 만들었습니다.</span>
+              
+              
+              
+            </span></article>
+          <article class="wf-card"><span class="wf-card__body">
+              
+              <b class="wf-card__title">사내 디자인 시스템 패키지</b>
+              <span class="wf-card__stack wf-card__stack--badges"><span class="wf-tag wf-tag--badge" style="--bdg-bg:#FF4785;--bdg-fg:#ffffff"><svg class="wf-tag__logo" viewBox="0 0 24 24" aria-hidden="true"><path d="M16.71.243l-.12 2.71a.18.18 0 00.29.15l1.06-.8.9.7a.18.18 0 00.28-.14l-.1-2.76 1.33-.1a1.2 1.2 0 011.279 1.2v21.596a1.2 1.2 0 01-1.26 1.2l-16.096-.72a1.2 1.2 0 01-1.15-1.16l-.75-19.797a1.2 1.2 0 011.13-1.27L16.7.222zM13.64 9.3c0 .47 3.16.24 3.59-.08 0-3.2-1.72-4.89-4.859-4.89-3.15 0-4.899 1.72-4.899 4.29 0 4.45 5.999 4.53 5.999 6.959 0 .7-.32 1.1-1.05 1.1-.96 0-1.35-.49-1.3-2.16 0-.36-3.649-.48-3.769 0-.27 4.03 2.23 5.2 5.099 5.2 2.79 0 4.969-1.49 4.969-4.18 0-4.77-6.099-4.64-6.099-6.999 0-.97.72-1.1 1.13-1.1.45 0 1.25.07 1.19 1.87z" fill="currentColor"/></svg>Storybook</span><span class="wf-tag wf-tag--badge" style="--bdg-bg:#3178C6;--bdg-fg:#ffffff"><svg class="wf-tag__logo" viewBox="0 0 24 24" aria-hidden="true"><path d="M1.125 0C.502 0 0 .502 0 1.125v21.75C0 23.498.502 24 1.125 24h21.75c.623 0 1.125-.502 1.125-1.125V1.125C24 .502 23.498 0 22.875 0zm17.363 9.75c.612 0 1.154.037 1.627.111a6.38 6.38 0 0 1 1.306.34v2.458a3.95 3.95 0 0 0-.643-.361 5.093 5.093 0 0 0-.717-.26 5.453 5.453 0 0 0-1.426-.2c-.3 0-.573.028-.819.086a2.1 2.1 0 0 0-.623.242c-.17.104-.3.229-.393.374a.888.888 0 0 0-.14.49c0 .196.053.373.156.529.104.156.252.304.443.444s.423.276.696.41c.273.135.582.274.926.416.47.197.892.407 1.266.628.374.222.695.473.963.753.268.279.472.598.614.957.142.359.214.776.214 1.253 0 .657-.125 1.21-.373 1.656a3.033 3.033 0 0 1-1.012 1.085 4.38 4.38 0 0 1-1.487.596c-.566.12-1.163.18-1.79.18a9.916 9.916 0 0 1-1.84-.164 5.544 5.544 0 0 1-1.512-.493v-2.63a5.033 5.033 0 0 0 3.237 1.2c.333 0 .624-.03.872-.09.249-.06.456-.144.623-.25.166-.108.29-.234.373-.38a1.023 1.023 0 0 0-.074-1.089 2.12 2.12 0 0 0-.537-.5 5.597 5.597 0 0 0-.807-.444 27.72 27.72 0 0 0-1.007-.436c-.918-.383-1.602-.852-2.053-1.405-.45-.553-.676-1.222-.676-2.005 0-.614.123-1.141.369-1.582.246-.441.58-.804 1.004-1.089a4.494 4.494 0 0 1 1.47-.629 7.536 7.536 0 0 1 1.77-.201zm-15.113.188h9.563v2.166H9.506v9.646H6.789v-9.646H3.375z" fill="currentColor"/></svg>TypeScript</span></span>
+              <span class="wf-card__desc">버튼부터 표까지 컴포넌트 42개를 만들고 문서 사이트를 함께 운영합니다.</span>
+              
+              
+              
+            </span></article>
+          <article class="wf-card"><span class="wf-card__body">
+              
+              <b class="wf-card__title">관리자 대시보드</b>
+              <span class="wf-card__stack wf-card__stack--badges"><span class="wf-tag wf-tag--badge" style="--bdg-bg:#555555;--bdg-fg:#ffffff">TanStack Table</span><span class="wf-tag wf-tag--badge" style="--bdg-bg:#555555;--bdg-fg:#ffffff">성능</span></span>
+              <span class="wf-card__desc">주문 1만 건 표를 끊김 없이 넘겨 보도록 가상 스크롤을 넣었습니다.</span>
+              
+              
+              
+            </span></article>
+        </div>
+        
+        
+      </div>
+    </section>
+    </div>
+    <div class="wf wf--row" style="grid-template-columns:repeat(2, minmax(0, 1fr));gap:24px">
+      <section class="wf__region" data-enter="left" style="min-height:0px;border-radius:0px;border-width:0px;padding:min(28px, 6vw)">
+      <div class="wf-video" style="align-items:flex-start;text-align:left">
+        
+        
+        <iframe class="wf-video__frame" src="https://www.youtube-nocookie.com/embed/YJGCZCaIZkQ" title="유튜브 영상" loading="lazy" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+        <p class="wf-video__cap">Chrome for Developers · Speed at Scale: Web Performance Tips and Tricks from the Trenches (Google I/O ’19)</p>
+      </div>
+    </section>
+      <section class="wf__region" id="추천하는-발표" data-enter="right" style="min-height:0px;border-radius:0px;border-width:0px;padding:min(36px, 6vw)">
+      <div class="wf-sec" style="align-items:flex-start">
+        <h2 class="wf-sec__title">추천하는 발표</h2>
+        <div class="wf-sec__cols" style="grid-template-columns:repeat(1, minmax(0, 1fr))">
+          <p class="wf-sec__body">웹 성능을 숫자로 측정하고 줄이는 방법을 정리한 발표입니다. 상품 상세 페이지를 고칠 때 이 순서대로 측정하며 바꿨습니다.</p>
+        </div>
+        <div class="wf-tags"><span class="wf-tag">Lighthouse</span><span class="wf-tag">이미지 지연 로딩</span><span class="wf-tag">서버 렌더링</span></div>
+      </div>
+    </section>
+    </div>
+    <div class="wf wf--row" style="grid-template-columns:repeat(1, minmax(0, 1fr));gap:24px">
+      <section class="wf__region" id="기술-스택" data-enter="up" style="min-height:0px;border-radius:0px;border-width:0px;padding:min(36px, 6vw)">
+      <div class="wf-gal is-phone2">
+        <h2 class="wf-sec__title">기술 스택</h2>
+        
+        
+        <div class="wf-gal__grid" style="grid-template-columns:repeat(3, minmax(0, 1fr))">
+          <article class="wf-card"><span class="wf-card__body">
+              
+              <b class="wf-card__title">자주 쓰는 것</b>
+              <span class="wf-card__stack wf-card__stack--badges"><span class="wf-tag wf-tag--badge" style="--bdg-bg:#3178C6;--bdg-fg:#ffffff"><svg class="wf-tag__logo" viewBox="0 0 24 24" aria-hidden="true"><path d="M1.125 0C.502 0 0 .502 0 1.125v21.75C0 23.498.502 24 1.125 24h21.75c.623 0 1.125-.502 1.125-1.125V1.125C24 .502 23.498 0 22.875 0zm17.363 9.75c.612 0 1.154.037 1.627.111a6.38 6.38 0 0 1 1.306.34v2.458a3.95 3.95 0 0 0-.643-.361 5.093 5.093 0 0 0-.717-.26 5.453 5.453 0 0 0-1.426-.2c-.3 0-.573.028-.819.086a2.1 2.1 0 0 0-.623.242c-.17.104-.3.229-.393.374a.888.888 0 0 0-.14.49c0 .196.053.373.156.529.104.156.252.304.443.444s.423.276.696.41c.273.135.582.274.926.416.47.197.892.407 1.266.628.374.222.695.473.963.753.268.279.472.598.614.957.142.359.214.776.214 1.253 0 .657-.125 1.21-.373 1.656a3.033 3.033 0 0 1-1.012 1.085 4.38 4.38 0 0 1-1.487.596c-.566.12-1.163.18-1.79.18a9.916 9.916 0 0 1-1.84-.164 5.544 5.544 0 0 1-1.512-.493v-2.63a5.033 5.033 0 0 0 3.237 1.2c.333 0 .624-.03.872-.09.249-.06.456-.144.623-.25.166-.108.29-.234.373-.38a1.023 1.023 0 0 0-.074-1.089 2.12 2.12 0 0 0-.537-.5 5.597 5.597 0 0 0-.807-.444 27.72 27.72 0 0 0-1.007-.436c-.918-.383-1.602-.852-2.053-1.405-.45-.553-.676-1.222-.676-2.005 0-.614.123-1.141.369-1.582.246-.441.58-.804 1.004-1.089a4.494 4.494 0 0 1 1.47-.629 7.536 7.536 0 0 1 1.77-.201zm-15.113.188h9.563v2.166H9.506v9.646H6.789v-9.646H3.375z" fill="currentColor"/></svg>TypeScript</span><span class="wf-tag wf-tag--badge" style="--bdg-bg:#61DAFB;--bdg-fg:#111111"><svg class="wf-tag__logo" viewBox="0 0 24 24" aria-hidden="true"><path d="M14.23 12.004a2.236 2.236 0 0 1-2.235 2.236 2.236 2.236 0 0 1-2.236-2.236 2.236 2.236 0 0 1 2.235-2.236 2.236 2.236 0 0 1 2.236 2.236zm2.648-10.69c-1.346 0-3.107.96-4.888 2.622-1.78-1.653-3.542-2.602-4.887-2.602-.41 0-.783.093-1.106.278-1.375.793-1.683 3.264-.973 6.365C1.98 8.917 0 10.42 0 12.004c0 1.59 1.99 3.097 5.043 4.03-.704 3.113-.39 5.588.988 6.38.32.187.69.275 1.102.275 1.345 0 3.107-.96 4.888-2.624 1.78 1.654 3.542 2.603 4.887 2.603.41 0 .783-.09 1.106-.275 1.374-.792 1.683-3.263.973-6.365C22.02 15.096 24 13.59 24 12.004c0-1.59-1.99-3.097-5.043-4.032.704-3.11.39-5.587-.988-6.38-.318-.184-.688-.277-1.092-.278zm-.005 1.09v.006c.225 0 .406.044.558.127.666.382.955 1.835.73 3.704-.054.46-.142.945-.25 1.44-.96-.236-2.006-.417-3.107-.534-.66-.905-1.345-1.727-2.035-2.447 1.592-1.48 3.087-2.292 4.105-2.295zm-9.77.02c1.012 0 2.514.808 4.11 2.28-.686.72-1.37 1.537-2.02 2.442-1.107.117-2.154.298-3.113.538-.112-.49-.195-.964-.254-1.42-.23-1.868.054-3.32.714-3.707.19-.09.4-.127.563-.132zm4.882 3.05c.455.468.91.992 1.36 1.564-.44-.02-.89-.034-1.345-.034-.46 0-.915.01-1.36.034.44-.572.895-1.096 1.345-1.565zM12 8.1c.74 0 1.477.034 2.202.093.406.582.802 1.203 1.183 1.86.372.64.71 1.29 1.018 1.946-.308.655-.646 1.31-1.013 1.95-.38.66-.773 1.288-1.18 1.87-.728.063-1.466.098-2.21.098-.74 0-1.477-.035-2.202-.093-.406-.582-.802-1.204-1.183-1.86-.372-.64-.71-1.29-1.018-1.946.303-.657.646-1.313 1.013-1.954.38-.66.773-1.286 1.18-1.868.728-.064 1.466-.098 2.21-.098zm-3.635.254c-.24.377-.48.763-.704 1.16-.225.39-.435.782-.635 1.174-.265-.656-.49-1.31-.676-1.947.64-.15 1.315-.283 2.015-.386zm7.26 0c.695.103 1.365.23 2.006.387-.18.632-.405 1.282-.66 1.933-.2-.39-.41-.783-.64-1.174-.225-.392-.465-.774-.705-1.146zm3.063.675c.484.15.944.317 1.375.498 1.732.74 2.852 1.708 2.852 2.476-.005.768-1.125 1.74-2.857 2.475-.42.18-.88.342-1.355.493-.28-.958-.646-1.956-1.1-2.98.45-1.017.81-2.01 1.085-2.964zm-13.395.004c.278.96.645 1.957 1.1 2.98-.45 1.017-.812 2.01-1.086 2.964-.484-.15-.944-.318-1.37-.5-1.732-.737-2.852-1.706-2.852-2.474 0-.768 1.12-1.742 2.852-2.476.42-.18.88-.342 1.356-.494zm11.678 4.28c.265.657.49 1.312.676 1.948-.64.157-1.316.29-2.016.39.24-.375.48-.762.705-1.158.225-.39.435-.788.636-1.18zm-9.945.02c.2.392.41.783.64 1.175.23.39.465.772.705 1.143-.695-.102-1.365-.23-2.006-.386.18-.63.406-1.282.66-1.933zM17.92 16.32c.112.493.2.968.254 1.423.23 1.868-.054 3.32-.714 3.708-.147.09-.338.128-.563.128-1.012 0-2.514-.807-4.11-2.28.686-.72 1.37-1.536 2.02-2.44 1.107-.118 2.154-.3 3.113-.54zm-11.83.01c.96.234 2.006.415 3.107.532.66.905 1.345 1.727 2.035 2.446-1.595 1.483-3.092 2.295-4.11 2.295-.22-.005-.406-.05-.553-.132-.666-.38-.955-1.834-.73-3.703.054-.46.142-.944.25-1.438zm4.56.64c.44.02.89.034 1.345.034.46 0 .915-.01 1.36-.034-.44.572-.895 1.095-1.345 1.565-.455-.47-.91-.993-1.36-1.565z" fill="currentColor"/></svg>React</span><span class="wf-tag wf-tag--badge" style="--bdg-bg:#000000;--bdg-fg:#ffffff"><svg class="wf-tag__logo" viewBox="0 0 24 24" aria-hidden="true"><path d="M18.665 21.978C16.758 23.255 14.465 24 12 24 5.377 24 0 18.623 0 12S5.377 0 12 0s12 5.377 12 12c0 3.583-1.574 6.801-4.067 9.001L9.219 7.2H7.2v9.596h1.615V9.251l9.85 12.727Zm-3.332-8.533 1.6 2.061V7.2h-1.6v6.245Z" fill="currentColor"/></svg>Next.js</span><span class="wf-tag wf-tag--badge" style="--bdg-bg:#FF4154;--bdg-fg:#ffffff"><svg class="wf-tag__logo" viewBox="0 0 24 24" aria-hidden="true"><path d="M6.9297 13.6875c.164-.0938.375-.0352.4687.1328l.0625.1055c.4805.8515.9805 1.6601 1.5 2.4258.6133.9023 1.3047 1.8164 2.0743 2.7421a.3455.3455 0 0 1-.0391.4844l-.0742.0664c-2.543 2.2227-4.1914 2.664-4.9532 1.332-.746-1.3046-.4765-3.6718.8086-7.1093a.3437.3437 0 0 1 .1524-.1797ZM17.75 16.3008c.1836-.0313.3594.086.3945.2695l.0196.1016c.6289 3.2851.1875 4.9297-1.3243 4.9297-1.4804 0-3.3593-1.4024-5.6484-4.2032a.3271.3271 0 0 1-.0742-.2226c0-.1875.1562-.3399.3437-.3399h.1211a32.9838 32.9838 0 0 0 2.8086-.0976c1.0703-.086 2.1914-.2305 3.3594-.4375zm.871-6.9766a.3528.3528 0 0 1 .4454-.211l.1016.0352c3.2617 1.1094 4.5039 2.332 3.7187 3.6641-.7656 1.3047-2.9922 2.254-6.6836 2.8477-.082.0117-.168-.004-.2383-.047-.168-.0976-.2265-.3085-.125-.4765l.0625-.1054c.504-.8438.957-1.6836 1.3672-2.5235.4766-.9883.9297-2.0508 1.3516-3.1836zM7.797 8.3398c.082-.0117.168.004.2383.047.168.0976.2265.3085.125.4765l-.0625.1054a34.0882 34.0882 0 0 0-1.3672 2.5235c-.4766.9883-.9297 2.0508-1.3516 3.1836a.3528.3528 0 0 1-.4453.211l-.1016-.0352c-3.2617-1.1094-4.5039-2.332-3.7187-3.6641.7656-1.3047 2.9922-2.254 6.6836-2.8477Zm5.2812-3.9843c2.543-2.2227 4.1914-2.664 4.9532-1.332.746 1.3046.4765 3.6718-.8086 7.1093a.3436.3436 0 0 1-.1524.1797c-.164.0938-.375.0352-.4687-.1328l-.0625-.1055c-.4805-.8515-.9805-1.6601-1.5-2.4258-.6133-.9023-1.3047-1.8164-2.0743-2.7421a.3455.3455 0 0 1 .0391-.4844Zm-5.793-2.082c1.4805 0 3.3633 1.4023 5.6485 4.203a.3488.3488 0 0 1 .0781.2188c-.0039.1914-.1562.3438-.3476.3438l-.1172-.004a34.5835 34.5835 0 0 0-2.8086.1016c-1.0742.086-2.1953.2305-3.3633.4375a.343.343 0 0 1-.3945-.2734l-.0196-.0977c-.629-3.2851-.1876-4.9297 1.3242-4.9297Zm2.8711 5.8124h3.6875a.638.638 0 0 1 .5508.3164l1.8477 3.2188a.6437.6437 0 0 1 0 .6289l-1.8477 3.2227a.638.638 0 0 1-.5507.3164h-3.6875c-.2266 0-.4375-.1211-.547-.3164L7.7579 12.25a.6437.6437 0 0 1 0-.629l1.8516-3.2187c.1093-.1953.3203-.3164.5468-.3164Zm3.2305.793a.638.638 0 0 1 .5508.3164l1.3906 2.4258a.6437.6437 0 0 1 0 .6289l-1.3906 2.4297a.638.638 0 0 1-.5508.3164h-2.7734c-.2266 0-.4375-.1211-.5469-.3164L8.672 12.25a.6437.6437 0 0 1 0-.629l1.3945-2.4257c.1094-.1953.3203-.3164.5469-.3164Zm-.4922.8672h-1.789c-.2266 0-.4336.1172-.547.3164l-.8983 1.5586a.6437.6437 0 0 0 0 .6289l.8984 1.5625a.6317.6317 0 0 0 .5469.3164h1.789a.6317.6317 0 0 0 .547-.3164l.8983-1.5625a.6437.6437 0 0 0 0-.629l-.8984-1.5585c-.1133-.1992-.3203-.3164-.5469-.3164Zm-.4765.8281c.2265 0 .4375.1211.5468.3164l.422.7305c.1132.1953.1132.4375 0 .6289l-.422.7344c-.1093.1953-.3203.3164-.5468.3164h-.836a.6317.6317 0 0 1-.5468-.3164l-.422-.7344c-.1132-.1914-.1132-.4336 0-.629l.422-.7304a.6317.6317 0 0 1 .5468-.3164zm-.418.8164a.548.548 0 0 0-.4727.2735c-.0976.168-.0976.375 0 .5468a.5444.5444 0 0 0 .4727.2696.5444.5444 0 0 0 .4727-.2696c.0976-.1718.0976-.3789 0-.5468A.548.548 0 0 0 12 11.3906Zm-4.4219.5469h.9805M18.9805 7.75c.3906-1.8945.4765-3.3438.2226-4.3984-.1484-.629-.4218-1.1368-.8398-1.5078-.4414-.3907-1-.582-1.625-.582-1.0352 0-2.1211.4726-3.2813 1.3671-.4726.3633-.9648.8047-1.4726 1.3164-.043-.0508-.086-.1015-.1367-.1445-1.4454-1.2852-2.6602-2.082-3.6993-2.3906-.6171-.1836-1.1953-.1993-1.7226-.0235-.5586.1875-1.004.5742-1.3164 1.1172-.5156.8945-.6524 2.0742-.461 3.5274.0782.5898.2149 1.2343.4024 1.9335a1.1187 1.1187 0 0 0-.2149.047C3.008 8.621 1.711 9.2694.9258 10.0155c-.4649.4414-.7695.9375-.8828 1.4805-.1133.5781 0 1.1562.3125 1.6992.5156.8945 1.4648 1.5977 2.8164 2.1563.543.2226 1.1562.4257 1.8437.6093a1.0227 1.0227 0 0 0-.0703.2266c-.3906 1.8906-.4765 3.3438-.2226 4.3945.1484.629.4257 1.1407.8398 1.5078.4414.3907 1 .582 1.625.582 1.0352 0 2.121-.4726 3.2813-1.3632.4765-.3711.9726-.8164 1.4882-1.336a1.2 1.2 0 0 0 .1953.2266c1.4454 1.2852 2.6602 2.082 3.6993 2.3906.6172.1836 1.1953.1993 1.7226.0235.5586-.1875 1.004-.5742 1.3164-1.1172.5157-.8945.6524-2.0742.461-3.5273-.082-.6133-.2227-1.2813-.4258-2.0118a1.2248 1.2248 0 0 0 .2383-.0468c1.828-.6094 3.125-1.2578 3.9101-2.004.4649-.4413.7696-.9374.8828-1.4804.1133-.5781 0-1.1563-.3125-1.6992-.5156-.8946-1.4648-1.5977-2.8164-2.1563-.5586-.2304-1.1953-.4414-1.9062-.625a.8647.8647 0 0 0 .0586-.1953z" fill="currentColor"/></svg>TanStack Query</span></span>
+              
+              
+              
+              
+            </span></article>
+          <article class="wf-card"><span class="wf-card__body">
+              
+              <b class="wf-card__title">써 본 것</b>
+              <span class="wf-card__stack wf-card__stack--badges"><span class="wf-tag wf-tag--badge" style="--bdg-bg:#555555;--bdg-fg:#ffffff">Vue 3</span><span class="wf-tag wf-tag--badge" style="--bdg-bg:#FF3E00;--bdg-fg:#ffffff"><svg class="wf-tag__logo" viewBox="0 0 24 24" aria-hidden="true"><path d="M10.354 21.125a4.44 4.44 0 0 1-4.765-1.767 4.109 4.109 0 0 1-.703-3.107 3.898 3.898 0 0 1 .134-.522l.105-.321.287.21a7.21 7.21 0 0 0 2.186 1.092l.208.063-.02.208a1.253 1.253 0 0 0 .226.83 1.337 1.337 0 0 0 1.435.533 1.231 1.231 0 0 0 .343-.15l5.59-3.562a1.164 1.164 0 0 0 .524-.778 1.242 1.242 0 0 0-.211-.937 1.338 1.338 0 0 0-1.435-.533 1.23 1.23 0 0 0-.343.15l-2.133 1.36a4.078 4.078 0 0 1-1.135.499 4.44 4.44 0 0 1-4.765-1.766 4.108 4.108 0 0 1-.702-3.108 3.855 3.855 0 0 1 1.742-2.582l5.589-3.563a4.072 4.072 0 0 1 1.135-.499 4.44 4.44 0 0 1 4.765 1.767 4.109 4.109 0 0 1 .703 3.107 3.943 3.943 0 0 1-.134.522l-.105.321-.286-.21a7.204 7.204 0 0 0-2.187-1.093l-.208-.063.02-.207a1.255 1.255 0 0 0-.226-.831 1.337 1.337 0 0 0-1.435-.532 1.231 1.231 0 0 0-.343.15L8.62 9.368a1.162 1.162 0 0 0-.524.778 1.24 1.24 0 0 0 .211.937 1.338 1.338 0 0 0 1.435.533 1.235 1.235 0 0 0 .344-.151l2.132-1.36a4.067 4.067 0 0 1 1.135-.498 4.44 4.44 0 0 1 4.765 1.766 4.108 4.108 0 0 1 .702 3.108 3.857 3.857 0 0 1-1.742 2.583l-5.589 3.562a4.072 4.072 0 0 1-1.135.499m10.358-17.95C18.484-.015 14.082-.96 10.9 1.068L5.31 4.63a6.412 6.412 0 0 0-2.896 4.295 6.753 6.753 0 0 0 .666 4.336 6.43 6.43 0 0 0-.96 2.396 6.833 6.833 0 0 0 1.168 5.167c2.229 3.19 6.63 4.135 9.812 2.108l5.59-3.562a6.41 6.41 0 0 0 2.896-4.295 6.756 6.756 0 0 0-.665-4.336 6.429 6.429 0 0 0 .958-2.396 6.831 6.831 0 0 0-1.167-5.168Z" fill="currentColor"/></svg>Svelte</span><span class="wf-tag wf-tag--badge" style="--bdg-bg:#339933;--bdg-fg:#ffffff"><svg class="wf-tag__logo" viewBox="0 0 24 24" aria-hidden="true"><path d="M11.998,24c-0.321,0-0.641-0.084-0.922-0.247l-2.936-1.737c-0.438-0.245-0.224-0.332-0.08-0.383 c0.585-0.203,0.703-0.25,1.328-0.604c0.065-0.037,0.151-0.023,0.218,0.017l2.256,1.339c0.082,0.045,0.197,0.045,0.272,0l8.795-5.076 c0.082-0.047,0.134-0.141,0.134-0.238V6.921c0-0.099-0.053-0.192-0.137-0.242l-8.791-5.072c-0.081-0.047-0.189-0.047-0.271,0 L3.075,6.68C2.99,6.729,2.936,6.825,2.936,6.921v10.15c0,0.097,0.054,0.189,0.139,0.235l2.409,1.392 c1.307,0.654,2.108-0.116,2.108-0.89V7.787c0-0.142,0.114-0.253,0.256-0.253h1.115c0.139,0,0.255,0.112,0.255,0.253v10.021 c0,1.745-0.95,2.745-2.604,2.745c-0.508,0-0.909,0-2.026-0.551L2.28,18.675c-0.57-0.329-0.922-0.945-0.922-1.604V6.921 c0-0.659,0.353-1.275,0.922-1.603l8.795-5.082c0.557-0.315,1.296-0.315,1.848,0l8.794,5.082c0.57,0.329,0.924,0.944,0.924,1.603 v10.15c0,0.659-0.354,1.273-0.924,1.604l-8.794,5.078C12.643,23.916,12.324,24,11.998,24z M19.099,13.993 c0-1.9-1.284-2.406-3.987-2.763c-2.731-0.361-3.009-0.548-3.009-1.187c0-0.528,0.235-1.233,2.258-1.233 c1.807,0,2.473,0.389,2.747,1.607c0.024,0.115,0.129,0.199,0.247,0.199h1.141c0.071,0,0.138-0.031,0.186-0.081 c0.048-0.054,0.074-0.123,0.067-0.196c-0.177-2.098-1.571-3.076-4.388-3.076c-2.508,0-4.004,1.058-4.004,2.833 c0,1.925,1.488,2.457,3.895,2.695c2.88,0.282,3.103,0.703,3.103,1.269c0,0.983-0.789,1.402-2.642,1.402 c-2.327,0-2.839-0.584-3.011-1.742c-0.02-0.124-0.126-0.215-0.253-0.215h-1.137c-0.141,0-0.254,0.112-0.254,0.253 c0,1.482,0.806,3.248,4.655,3.248C17.501,17.007,19.099,15.91,19.099,13.993z" fill="currentColor"/></svg>Node.js</span><span class="wf-tag wf-tag--badge" style="--bdg-bg:#E10098;--bdg-fg:#ffffff"><svg class="wf-tag__logo" viewBox="0 0 24 24" aria-hidden="true"><path d="M12.002 0a2.138 2.138 0 1 0 0 4.277 2.138 2.138 0 1 0 0-4.277zm8.54 4.931a2.138 2.138 0 1 0 0 4.277 2.138 2.138 0 1 0 0-4.277zm0 9.862a2.138 2.138 0 1 0 0 4.277 2.138 2.138 0 1 0 0-4.277zm-8.54 4.931a2.138 2.138 0 1 0 0 4.276 2.138 2.138 0 1 0 0-4.276zm-8.542-4.93a2.138 2.138 0 1 0 0 4.276 2.138 2.138 0 1 0 0-4.277zm0-9.863a2.138 2.138 0 1 0 0 4.277 2.138 2.138 0 1 0 0-4.277zm8.542-3.378L2.953 6.777v10.448l9.049 5.224 9.047-5.224V6.777zm0 1.601 7.66 13.27H4.34zm-1.387.371L3.97 15.037V7.363zm2.774 0 6.646 3.838v7.674zM5.355 17.44h13.293l-6.646 3.836z" fill="currentColor"/></svg>GraphQL</span></span>
+              
+              
+              
+              
+            </span></article>
+          <article class="wf-card"><span class="wf-card__body">
+              
+              <b class="wf-card__title">도구</b>
+              <span class="wf-card__stack wf-card__stack--badges"><span class="wf-tag wf-tag--badge" style="--bdg-bg:#646CFF;--bdg-fg:#ffffff"><svg class="wf-tag__logo" viewBox="0 0 24 24" aria-hidden="true"><path d="M13.056 23.238a.57.57 0 0 1-1.02-.355v-5.202c0-.63-.512-1.143-1.144-1.143H5.148a.57.57 0 0 1-.464-.903l3.777-5.29c.54-.753 0-1.804-.93-1.804H.57a.574.574 0 0 1-.543-.746.6.6 0 0 1 .08-.157L5.008.78a.57.57 0 0 1 .467-.24h14.589a.57.57 0 0 1 .466.903l-3.778 5.29c-.54.755 0 1.806.93 1.806h5.745c.238 0 .424.138.513.322a.56.56 0 0 1-.063.603z" fill="currentColor"/></svg>Vite</span><span class="wf-tag wf-tag--badge" style="--bdg-bg:#555555;--bdg-fg:#ffffff">Playwright</span><span class="wf-tag wf-tag--badge" style="--bdg-bg:#FF4785;--bdg-fg:#ffffff"><svg class="wf-tag__logo" viewBox="0 0 24 24" aria-hidden="true"><path d="M16.71.243l-.12 2.71a.18.18 0 00.29.15l1.06-.8.9.7a.18.18 0 00.28-.14l-.1-2.76 1.33-.1a1.2 1.2 0 011.279 1.2v21.596a1.2 1.2 0 01-1.26 1.2l-16.096-.72a1.2 1.2 0 01-1.15-1.16l-.75-19.797a1.2 1.2 0 011.13-1.27L16.7.222zM13.64 9.3c0 .47 3.16.24 3.59-.08 0-3.2-1.72-4.89-4.859-4.89-3.15 0-4.899 1.72-4.899 4.29 0 4.45 5.999 4.53 5.999 6.959 0 .7-.32 1.1-1.05 1.1-.96 0-1.35-.49-1.3-2.16 0-.36-3.649-.48-3.769 0-.27 4.03 2.23 5.2 5.099 5.2 2.79 0 4.969-1.49 4.969-4.18 0-4.77-6.099-4.64-6.099-6.999 0-.97.72-1.1 1.13-1.1.45 0 1.25.07 1.19 1.87z" fill="currentColor"/></svg>Storybook</span><span class="wf-tag wf-tag--badge" style="--bdg-bg:#2088FF;--bdg-fg:#ffffff"><svg class="wf-tag__logo" viewBox="0 0 24 24" aria-hidden="true"><path d="M10.984 13.836a.5.5 0 0 1-.353-.146l-.745-.743a.5.5 0 1 1 .706-.708l.392.391 1.181-1.18a.5.5 0 0 1 .708.707l-1.535 1.533a.504.504 0 0 1-.354.146zm9.353-.147l1.534-1.532a.5.5 0 0 0-.707-.707l-1.181 1.18-.392-.391a.5.5 0 1 0-.706.708l.746.743a.497.497 0 0 0 .706-.001zM4.527 7.452l2.557-1.585A1 1 0 0 0 7.09 4.17L4.533 2.56A1 1 0 0 0 3 3.406v3.196a1.001 1.001 0 0 0 1.527.85zm2.03-2.436L4 6.602V3.406l2.557 1.61zM24 12.5c0 1.93-1.57 3.5-3.5 3.5a3.503 3.503 0 0 1-3.46-3h-2.08a3.503 3.503 0 0 1-3.46 3 3.502 3.502 0 0 1-3.46-3h-.558c-.972 0-1.85-.399-2.482-1.042V17c0 1.654 1.346 3 3 3h.04c.244-1.693 1.7-3 3.46-3 1.93 0 3.5 1.57 3.5 3.5S13.43 24 11.5 24a3.502 3.502 0 0 1-3.46-3H8c-2.206 0-4-1.794-4-4V9.899A5.008 5.008 0 0 1 0 5c0-2.757 2.243-5 5-5s5 2.243 5 5a5.005 5.005 0 0 1-4.952 4.998A2.482 2.482 0 0 0 7.482 12h.558c.244-1.693 1.7-3 3.46-3a3.502 3.502 0 0 1 3.46 3h2.08a3.503 3.503 0 0 1 3.46-3c1.93 0 3.5 1.57 3.5 3.5zm-15 8c0 1.378 1.122 2.5 2.5 2.5s2.5-1.122 2.5-2.5-1.122-2.5-2.5-2.5S9 19.122 9 20.5zM5 9c2.206 0 4-1.794 4-4S7.206 1 5 1 1 2.794 1 5s1.794 4 4 4zm9 3.5c0-1.378-1.122-2.5-2.5-2.5S9 11.122 9 12.5s1.122 2.5 2.5 2.5 2.5-1.122 2.5-2.5zm9 0c0-1.378-1.122-2.5-2.5-2.5S18 11.122 18 12.5s1.122 2.5 2.5 2.5 2.5-1.122 2.5-2.5zm-13 8a.5.5 0 1 0 1 0 .5.5 0 0 0-1 0zm2 0a.5.5 0 1 0 1 0 .5.5 0 0 0-1 0zm12 0c0 1.93-1.57 3.5-3.5 3.5a3.503 3.503 0 0 1-3.46-3.002c-.007.001-.013.005-.021.005l-.506.017h-.017a.5.5 0 0 1-.016-.999l.506-.017c.018-.002.035.006.052.007A3.503 3.503 0 0 1 20.5 17c1.93 0 3.5 1.57 3.5 3.5zm-1 0c0-1.378-1.122-2.5-2.5-2.5S18 19.122 18 20.5s1.122 2.5 2.5 2.5 2.5-1.122 2.5-2.5z" fill="currentColor"/></svg>GitHub Actions</span></span>
+              
+              
+              
+              
+            </span></article>
+        </div>
+        
+        
+      </div>
+    </section>
+    </div>
+    <a class="wf-down" href="#%EB%8C%80%ED%91%9C-%ED%94%84%EB%A1%9C%EC%A0%9D%ED%8A%B8" aria-label="아래로 이동"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 5v14M6 13l6 6 6-6"/></svg></a>
+  </div>
+  </section>
+  <section class="wf-pg" id="pg-2">
+  <div class="wf-page is-rowmax wf-enter wf-enter--up wf-ix" style="font-family:'Inter', -apple-system, 'Segoe UI', 'Malgun Gothic', 'Apple SD Gothic Neo', 'Noto Sans KR', system-ui, sans-serif;background:#0b0b12;--wf-bg:#0b0b12;--wf-text:#e9e9f2;color:#e9e9f2;--wf-surface:#16161f;--wf-line:#262633;--wf-muted:#b9bad4;--wf-accent:#6b6bff;--wf-on-accent:#ffffff;--wf-max:1200px;padding:10px 32px;--fx-dot-color:#7c8cff;--fx-star-color:#ffffff;--fx-char-color:#e9e9f2;--enter-at:2%;--wfm-bg:#f7f6f2;--wfm-text:#1d1d24;--wfm-surface:#ffffff;--wfm-line:#e3e1d9;--wfm-muted:#5d5d68;gap:24px">
+    <div class="wf wf--row" style="grid-template-columns:repeat(24, minmax(0, 1fr));gap:24px">
+      <section class="wf__region" id="경력" data-enter="left" style="grid-column:1 / span 12;min-height:0px;border-radius:0px;border-width:0px;padding:min(36px, 6vw)">
+      <div class="wf-tl">
+        
+        <h2 class="wf-tl__title">경력</h2>
+        <ol class="wf-tl__list"><li class="wf-tl__item"><span class="wf-tl__label">2022~현재</span><b class="wf-tl__head">커머스 플랫폼 회사 · 프론트엔드 개발자</b><p class="wf-tl__desc">상품 상세, 장바구니, 주문 화면을 맡고 있습니다. 팀원 6명과 함께 일합니다.</p></li>
+        <li class="wf-tl__item"><span class="wf-tl__label">2020~2022</span><b class="wf-tl__head">예약 서비스 스타트업 · 웹 개발자</b><p class="wf-tl__desc">예약 화면과 관리자 페이지를 처음부터 만들었습니다.</p></li>
+        <li class="wf-tl__item"><span class="wf-tl__label">2019~2020</span><b class="wf-tl__head">웹 에이전시 · 퍼블리셔</b><p class="wf-tl__desc">공공기관 웹사이트 9곳의 화면을 코딩했습니다.</p></li></ol>
+      </div>
+    </section>
+      <section class="wf__region" id="발표-오픈소스" data-enter="right" style="grid-column:13 / span 12;min-height:0px;border-radius:0px;border-width:0px;padding:min(28px, 6vw)">
+      <div class="wf-table wf-table--stack">
+        <h2 class="wf-sec__title">발표 · 오픈소스</h2>
+        <div class="wf-table__scroll"><table><thead><tr><th scope="col">연도</th><th scope="col">내용</th><th scope="col">자리</th></tr></thead><tbody><tr><td data-h="연도">2025</td><td data-h="내용">느린 상품 페이지를 빠르게 만든 과정 발표</td><td data-h="자리">서울 프론트엔드 밋업</td></tr><tr><td data-h="연도">2024</td><td data-h="내용">날짜 선택 라이브러리 접근성 수정 기여</td><td data-h="자리">GitHub 오픈소스</td></tr><tr><td data-h="연도">2023</td><td data-h="내용">사내 디자인 시스템 도입기 글 연재</td><td data-h="자리">회사 기술 블로그</td></tr></tbody></table></div>
+        
+      </div>
+    </section>
+    </div>
+    <div class="wf wf--row" style="grid-template-columns:repeat(2, minmax(0, 1fr));gap:24px">
+      <section class="wf__region" id="자주-받는-질문" data-enter="left" style="min-height:0px;border-radius:0px;border-width:0px;padding:min(28px, 6vw)">
+      <div class="wf-faq">
+        <h2 class="wf-sec__title">자주 받는 질문</h2>
+        <details class="wf-faq__item"><summary class="wf-faq__q">외주 작업도 받으시나요?</summary><p class="wf-faq__a">주말에 진행할 수 있는 2주 이내 작업만 받고 있습니다. 메일로 일정과 범위를 알려 주세요.</p></details>
+        <details class="wf-faq__item"><summary class="wf-faq__q">백엔드도 하시나요?</summary><p class="wf-faq__a">Node.js로 간단한 API를 만들 수 있습니다. 큰 서버 작업은 다른 개발자와 함께 합니다.</p></details>
+        <details class="wf-faq__item"><summary class="wf-faq__q">코드를 볼 수 있나요?</summary><p class="wf-faq__a">GitHub에 개인 프로젝트 12개를 공개해 두었습니다. 회사 코드는 보여 드릴 수 없습니다.</p></details>
+        <script>(function(f){f=document.currentScript.parentNode;var was=[];addEventListener('beforeprint',function(){was=[].map.call(f.querySelectorAll('details'),function(d){var o=d.open;d.open=true;return o;});});addEventListener('afterprint',function(){[].forEach.call(f.querySelectorAll('details'),function(d,k){d.open=!!was[k];});});})();</script>
+      </div>
+    </section>
+      <section class="wf__region" id="학력-교육" data-enter="right" style="min-height:0px;border-radius:0px;border-width:0px;padding:min(36px, 6vw)">
+      <div class="wf-sec" style="align-items:flex-start">
+        <h2 class="wf-sec__title">학력 · 교육</h2>
+        
+        <dl class="wf-price"><div class="wf-price__row"><dt>컴퓨터공학과 졸업</dt><span class="wf-price__dots" aria-hidden="true"></span><dd>2019년</dd></div><div class="wf-price__row"><dt>정보처리기사</dt><span class="wf-price__dots" aria-hidden="true"></span><dd>2018년</dd></div><div class="wf-price__row"><dt>웹 접근성 교육 과정 수료</dt><span class="wf-price__dots" aria-hidden="true"></span><dd>2023년</dd></div></dl>
+      </div>
+    </section>
+    </div>
+    <a class="wf-down" href="#%EA%B2%BD%EB%A0%A5" aria-label="아래로 이동"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 5v14M6 13l6 6 6-6"/></svg></a>
+  </div>
+  </section>
+  <section class="wf-pg" id="pg-3">
+  <div class="wf-page is-rowmax wf-enter wf-enter--up wf-ix" style="font-family:'Inter', -apple-system, 'Segoe UI', 'Malgun Gothic', 'Apple SD Gothic Neo', 'Noto Sans KR', system-ui, sans-serif;background:#0b0b12;--wf-bg:#0b0b12;--wf-text:#e9e9f2;color:#e9e9f2;--wf-surface:#16161f;--wf-line:#262633;--wf-muted:#b9bad4;--wf-accent:#6b6bff;--wf-on-accent:#ffffff;--wf-max:1200px;padding:10px 32px;--fx-dot-color:#7c8cff;--fx-star-color:#ffffff;--fx-char-color:#e9e9f2;--enter-at:2%;--wfm-bg:#f7f6f2;--wfm-text:#1d1d24;--wfm-surface:#ffffff;--wfm-line:#e3e1d9;--wfm-muted:#5d5d68;gap:24px">
+    <div class="wf" style="grid-template-columns:minmax(0, 1fr);grid-template-rows:auto auto 1fr auto;gap:24px">
+    <section class="wf__region" id="contact" data-enter="up" style="grid-column:1;grid-row:2;min-height:0px;border-radius:0px;border-width:0px;padding:min(40px, 6vw)">
+      <div class="wf-contact" style="align-items:flex-start;text-align:left">
+        <h2 class="wf-sec__title">$ mail</h2>
+        <p class="wf-sec__body">채용 제안과 외주 문의는 메일로 받습니다.</p>
+        <a class="wf-contact__mail is-big" href="mailto:dohyun@example.com">dohyun@example.com</a>
+        
+        
+        
+        
+        
+        
+      </div>
+    </section>
+    <section class="wf__region" data-enter="up" style="grid-column:1;grid-row:3;min-height:96px;border-radius:0px;border-width:0px;padding:min(28px, 6vw)" data-fx="mxHover">
+      <div class="wf-links wf-links--buttons" style="align-items:flex-start">
+        
+        <div class="wf-links__row">
+          <a class="wf-link" href="https://github.com/" target="_blank" rel="noreferrer noopener">GitHub · 개인 프로젝트 12개</a>
+          <a class="wf-link" href="https://velog.io/" target="_blank" rel="noreferrer noopener">기술 블로그 · 글 34편</a>
+          <a class="wf-link" href="https://linkedin.com/" target="_blank" rel="noreferrer noopener">링크드인</a>
+        </div>
+      </div>
+    </section>
+    </div>
+    <a class="wf-down" href="#contact" aria-label="아래로 이동"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 5v14M6 13l6 6 6-6"/></svg></a>
+  </div>
+  </section>
+  <div class="wf-page wf-footbar" style="font-family:'Inter', -apple-system, 'Segoe UI', 'Malgun Gothic', 'Apple SD Gothic Neo', 'Noto Sans KR', system-ui, sans-serif;background:#0b0b12;--wf-bg:#0b0b12;--wf-text:#e9e9f2;color:#e9e9f2;--wf-surface:#16161f;--wf-line:#262633;--wf-muted:#b9bad4;--wf-accent:#6b6bff;--wf-on-accent:#ffffff;--wf-max:1200px;padding:10px 32px;--fx-dot-color:#7c8cff;--fx-star-color:#ffffff;--fx-char-color:#e9e9f2;--enter-at:2%;--wfm-bg:#f7f6f2;--wfm-text:#1d1d24;--wfm-surface:#ffffff;--wfm-line:#e3e1d9;--wfm-muted:#5d5d68;gap:24px"><div class="wf"><div class="wf__region" data-enter="up" style="grid-column:1;grid-row:2;min-height:0px;border-radius:0px;border-width:0px;padding:min(24px, 6vw)"><footer class="wf-bar wf-bar--foot" style="justify-content:space-between">
         <span class="wf-foot__text">© <span data-year="2026">2026</span><script>(function(e){e=document.currentScript.previousElementSibling;var y=new Date().getFullYear();if(y>+e.getAttribute('data-year'))e.textContent=y;})();</script> 박도현. 포메로 만든 샘플 사이트입니다.</span>
         <nav class="wf-nav" style="gap:18px">
-        <a href="index.html" class="wf-nav__item is-current">홈</a>
-        <a href="작업.html" class="wf-nav__item">작업</a>
-        <a href="이력.html" class="wf-nav__item">이력</a>
-        <a href="연락처.html" class="wf-nav__item">연락처</a>
+        <a href="#pg-0" class="wf-nav__item is-current">홈</a>
+        <a href="#pg-1" class="wf-nav__item">작업</a>
+        <a href="#pg-2" class="wf-nav__item">이력</a>
+        <a href="#pg-3" class="wf-nav__item">연락처</a>
       </nav>
         
         
         
-      </footer></div>
-    </div>
-    <div class="wf wf--row" style="grid-template-columns:repeat(1, minmax(0, 1fr));gap:24px">
-      <section class="wf__region" id="프로젝트" data-enter="up" style="min-height:0px;border-radius:0px;border-width:0px;padding:min(36px, 6vw)">
-      <div class="wf-gal is-phone2">
-        <h2 class="wf-sec__title">프로젝트</h2>
-        
-        
-        <div class="wf-gal__grid" style="grid-template-columns:repeat(1, minmax(0, 1fr))">
-          <a class="wf-card has-detail" href="#detail-x1-1-1"><span class="wf-card__body">
-              
-              <b class="wf-card__title">커머스 상품 상세 페이지 개편</b>
-              <span class="wf-card__stack">Next.js, 이미지 최적화</span>
-              <span class="wf-card__desc">첫 화면 표시 시간을 4.1초에서 1.8초로 줄였습니다.</span>
-              
-              
-              
-            </span></a>
-          <a class="wf-card has-detail" href="#detail-x1-1-2"><span class="wf-card__body">
-              
-              <b class="wf-card__title">병원 진료 예약 화면</b>
-              <span class="wf-card__stack">React, 웹 접근성</span>
-              <span class="wf-card__desc">달력과 시간 선택을 키보드와 화면 낭독기로도 쓸 수 있게 만들었습니다.</span>
-              
-              
-              
-            </span></a>
-          <a class="wf-card has-detail" href="#detail-x1-1-3"><span class="wf-card__body">
-              
-              <b class="wf-card__title">관리자 주문 표</b>
-              <span class="wf-card__stack">TanStack Table, 성능</span>
-              <span class="wf-card__desc">주문 1만 건 표를 끊김 없이 넘겨 보도록 만들었습니다.</span>
-              
-              
-              
-            </span></a>
-        </div>
-        
-        <div class="wf-detail" id="detail-x1-1-1">
-            <a class="wf-detail__scrim" href="#!" aria-label="닫기"></a>
-            <div class="wf-detail__box">
-              <a class="wf-detail__close" href="#!" aria-label="닫기">✕</a>
-              
-              <b class="wf-detail__title">커머스 상품 상세 페이지 개편</b>
-              <span class="wf-card__stack">Next.js, 이미지 최적화</span>
-              <p class="wf-detail__body">문제: 상품 사진이 늦게 떠서 휴대폰 이탈이 많았습니다.<br />한 일: 이미지 지연 로딩과 서버 렌더링을 넣었습니다.<br />결과: 첫 화면 표시가 4.1초에서 1.8초로 줄었습니다.</p>
-              
-              
-            </div>
-          </div>
-        <div class="wf-detail" id="detail-x1-1-2">
-            <a class="wf-detail__scrim" href="#!" aria-label="닫기"></a>
-            <div class="wf-detail__box">
-              <a class="wf-detail__close" href="#!" aria-label="닫기">✕</a>
-              
-              <b class="wf-detail__title">병원 진료 예약 화면</b>
-              <span class="wf-card__stack">React, 웹 접근성</span>
-              <p class="wf-detail__body">문제: 마우스 없이는 예약할 수 없었습니다.<br />한 일: 달력을 화살표 키로 움직이고 날짜를 읽어 주도록 다시 만들었습니다.<br />결과: 접근성 점검 항목 24개를 모두 통과했습니다.</p>
-              
-              
-            </div>
-          </div>
-        <div class="wf-detail" id="detail-x1-1-3">
-            <a class="wf-detail__scrim" href="#!" aria-label="닫기"></a>
-            <div class="wf-detail__box">
-              <a class="wf-detail__close" href="#!" aria-label="닫기">✕</a>
-              
-              <b class="wf-detail__title">관리자 주문 표</b>
-              <span class="wf-card__stack">TanStack Table, 성능</span>
-              <p class="wf-detail__body">문제: 주문이 많은 날 표가 멈췄습니다.<br />한 일: 보이는 줄만 그리는 가상 스크롤을 넣었습니다.<br />결과: 1만 건을 한 화면에서 바로 넘겨 봅니다.</p>
-              
-              
-            </div>
-          </div>
-      </div>
-    </section>
-    </div>
-    <a class="wf-down" href="#%ED%94%84%EB%A1%9C%EC%A0%9D%ED%8A%B8" aria-label="아래로 이동"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 5v14M6 13l6 6 6-6"/></svg></a>
-  </div>
+      </footer></div></div></div>
   <script>(function(){if(!('IntersectionObserver' in window))return;var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){e.target.classList.remove('is-tfx-wait');io.unobserve(e.target);}});},{threshold:0.15});[].forEach.call(document.querySelectorAll('.wf-tfx'),function(el){if(el.getBoundingClientRect().top>innerHeight*0.85){el.classList.add('is-tfx-wait');io.observe(el);}});})();</script>
   <script type="module" src="./assets/init.js"></script>
+  <script>(function(){var L=[].slice.call(document.querySelectorAll('.wf-headbar a[href^="#pg-"]'));if(!L.length)return;
+  var S=[].slice.call(document.querySelectorAll('.wf-pg'));
+  var set=function(i){L.forEach(function(a,k){a.classList.toggle('is-current',k===i);});};
+  L.forEach(function(a,i){a.addEventListener('click',function(){set(i);});});
+  if('IntersectionObserver'in window){var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){var i=S.indexOf(e.target);if(i>-1)set(i);}});},{rootMargin:'-45% 0px -50% 0px'});
+  S.forEach(function(s){io.observe(s);});}
+  })();</script>
 </body>
 </html>
